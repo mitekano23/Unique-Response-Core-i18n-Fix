@@ -1,0 +1,18 @@
+{
+  "Name": "Unique Response Core - i18n Fix",
+  "Author": "mitekano23",
+  "Version": "1.0.0",
+  "Description": "Refresh Unique Response Core dialogue in the active language and restore missing response keys.",
+  "UniqueID": "mitekano23.UniqueResponseCoreI18nFix",
+  "MinimumApiVersion": "4.5.2",
+  "EntryDll": "UniqueResponseCoreI18nFix.dll",
+  "Dependencies": [
+    {
+      "UniqueID": "misscoriel.UCRFix",
+      "MinimumVersion": "2.1.7"
+    }
+  ],
+  "UpdateKeys": [
+    "Nexus:57494"
+  ]
+}
